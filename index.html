@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Productivity Dashboard</h1>
+            <button id="themeBtn">🌙</button>
+        </header>
+
+        <div class="clock-card">
+            <h2 id="greeting">Good Day</h2>
+            <div id="clock">00:00:00</div>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h2>To-Do List</h2>
+                <div class="todo-input">
+                    <input type="text" id="taskInput" placeholder="Add a task...">
+                    <button onclick="addTask()">Add</button>
+                </div>
+                <ul id="taskList"></ul>
+            </div>
+
+            <div class="card">
+                <h2>Quick Notes</h2>
+                <textarea id="notes" placeholder="Write notes here..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    transition:0.4s;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:2rem;
+}
+
+#themeBtn{
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:1.2rem;
+}
+
+.clock-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#clock{
+    font-size:3rem;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.todo-input{
+    display:flex;
+    margin:15px 0;
+}
+
+.todo-input input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.todo-input button{
+    margin-left:10px;
+    padding:10px 15px;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    background:#f4f4f4;
+    margin-top:10px;
+    border-radius:8px;
+}
+
+.delete{
+    color:red;
+    cursor:pointer;
+}
+
+textarea{
+    width:100%;
+    height:250px;
+    border:none;
+    outline:none;
+    resize:none;
+    font-size:1rem;
+}
+
+.dark{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.dark .card{
+    background:#1f2937;
+    color:white;
+}
+
+.dark textarea{
+    background:#1f2937;
+    color:white;
+}
+
+.dark li{
+    background:#374151;
+}
+
+@media(max-width:768px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    #clock{
+        font-size:2rem;
+    }
+}
